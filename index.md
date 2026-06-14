@@ -2,7 +2,7 @@
 
 Last updated: June 14, 2026
 
-Priya ("we", "our", or "us") operates the **Animal Rescue Match** mobile application (the "Service"). 
+Sreekanth ("we", "our", or "us") operates the **Animal Rescue Match** mobile application (the "Service"). 
 
 This page informs you of our policies regarding the collection, use, and disclosure of personal data when you use our Service and the choices you have associated with that data.
 
